@@ -132,6 +132,14 @@ This project uses a modern enterprise dashboard design with:
 
 ---
 
+# 🎥 Project Demo Video
+
+Watch the complete project walkthrough and UI demonstration here:
+
+[▶️ Watch Demo Video](https://drive.google.com/file/d/1IpX-seTEnKuQgwEohmzmr-YNj1eOCYGr/view?usp=sharing)
+
+---
+
 # 📁 Project Structure
 
 ```bash
